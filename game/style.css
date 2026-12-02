@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #05060f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+#wrap { text-align: center; }
+canvas {
+  display: block;
+  width: min(100vw, 177.78vh);
+  height: auto;
+  background: #070a1c;
+  border: 2px solid #26306b;
+  border-radius: 8px;
+}
+#hint { color: #8d97c9; font-size: 14px; margin: 10px 0 0; letter-spacing: 0.04em; }
